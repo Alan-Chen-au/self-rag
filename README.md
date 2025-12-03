@@ -1,2 +1,2 @@
-# self-rag
-Demo Self RAG
+# corrective-rag
+Corrective RAG Demo
